@@ -36,7 +36,6 @@ import NutritionRecipeDetail from "./components/Details/NutritionRecipeDetail";
 import UserCreatedNutritionRecipeDetail from "./components/Details/UserCreatedNutritionRecipeDetail";
 import UpdateUserRecipe from "./components/Nutrition/UpdateNutritionRecipe";
 import CreateNutritionRecipe from "./components/Nutrition/CreateNutritionRecipe";
-
 // Import SeasonalSpecials component
 import SeasonalSpecials from "./components/Home/SeasonalSpecials";
 import SeasonalRecipeDetails from "./components/Details/SeasonalRecipeDetails";
